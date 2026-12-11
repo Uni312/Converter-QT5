@@ -1,0 +1,1 @@
+python grain.py "F:\Python\Converter\UR1.png" grain.png --sigma 6
